@@ -1,0 +1,11 @@
+2026-12-20T09:00:02Z lab-ubuntu sshd[1101]: Accepted publickey for ansible from 192.0.2.20 port 44001 ssh2
+2026-12-20T09:12:01Z lab-ubuntu sshd[1201]: Failed password for invalid user oracle from 198.51.100.77 port 51001 ssh2
+2026-12-20T09:12:08Z lab-ubuntu sshd[1202]: Failed password for invalid user admin from 198.51.100.77 port 51002 ssh2
+2026-12-20T09:12:15Z lab-ubuntu sshd[1203]: Failed password for invalid user test from 198.51.100.77 port 51003 ssh2
+2026-12-20T09:12:22Z lab-ubuntu sshd[1204]: Failed password for invalid user deploy from 198.51.100.77 port 51004 ssh2
+2026-12-20T09:12:29Z lab-ubuntu sshd[1205]: Failed password for invalid user ubuntu from 198.51.100.77 port 51005 ssh2
+2026-12-20T09:13:02Z lab-ubuntu sshd[1206]: Accepted password for ubuntu from 198.51.100.77 port 51006 ssh2
+2026-12-20T09:18:11Z lab-ubuntu sshd[1301]: Failed password for root from 203.0.113.45 port 52001 ssh2
+2026-12-20T09:18:19Z lab-ubuntu sshd[1302]: Failed password for root from 203.0.113.45 port 52002 ssh2
+2026-12-20T09:18:27Z lab-ubuntu sshd[1303]: Failed password for root from 203.0.113.45 port 52003 ssh2
+2026-12-20T09:25:00Z lab-ubuntu sshd[1401]: Accepted publickey for analyst from 192.0.2.55 port 53001 ssh2
