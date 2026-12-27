@@ -1,0 +1,7 @@
+# SYNTHETIC illustrative auditd excerpt; not a real host record.
+type=PROCTITLE msg=audit(12/20/26 10:02:15.100:501): proctitle=whoami
+type=SYSCALL msg=audit(12/20/26 10:02:15.100:501): syscall=execve success=yes ppid=3905 pid=3907 auid=unset uid=www-data exe=/usr/bin/whoami
+type=PROCTITLE msg=audit(12/20/26 10:02:14.900:500): proctitle=/bin/sh -c whoami
+type=SYSCALL msg=audit(12/20/26 10:02:14.900:500): syscall=execve success=yes ppid=3898 pid=3905 auid=unset uid=www-data exe=/usr/bin/dash
+type=PROCTITLE msg=audit(12/20/26 10:02:14.700:499): proctitle=/usr/bin/python3 /opt/example-web/app.py
+type=SYSCALL msg=audit(12/20/26 10:02:14.700:499): syscall=execve success=yes ppid=1 pid=3898 auid=unset uid=www-data exe=/usr/bin/python3
